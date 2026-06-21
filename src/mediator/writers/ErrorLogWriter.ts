@@ -1,12 +1,13 @@
-import { SystemErrorRecord } from "../../models/DataRecord";
 import * as fs from "fs/promises";
 
 export class ErrorLogWriter {
-  private lines: string[] = [];
-  write(record: SystemErrorRecord) {
-    // TODO
+  private records: string[] = [];
+
+  write(record: any): void {
+    this.records.push(JSON.stringify(record));
   }
-  async finalize() {
-    // TODO
+
+  async finalize(): Promise<void> {
+    await fs.writeFile("src/output/errors.jsonl", this.records.join("\n"));
   }
 }
