@@ -1,0 +1,19 @@
+{
+  "name": "hw11-patterns",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "description": "Мета домашнього завдання — закріпити знання поведінкових патернів, **Ланцюжок відповідальностей** та **Посередник**, у сценарії обробки даних наближеному до реальності.",
+  "keywords": [],
+  "author": "Anastasiia Novikova <anasta.novikova.05@gmail.com>",
+  "license": "ISC"
+}
